@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мои дела</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="todo-box">
+        <h2>Мои задачи</h2>
+        
+        <div class="add-block">
+            <input type="text" id="newTask" placeholder="Что нужно сделать?">
+            <button id="addBtn">Добавить</button>
+        </div>
+        
+        <div class="counter">
+            <span id="totalTasks">Всего: 0</span>
+            <span id="doneTasks">Готово: 0</span>
+        </div>
+        
+        <div class="tasks-block">
+            <ul id="todoList"></ul>
+        </div>
+    </div>
+    
+    <script src="./index.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+.todo-box {
+    background-color: white;
+    width: 500px;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border: 2px solid black;
+}
+
+h2 {
+    color: black;
+    text-align: center;
+}
+
+.add-block {
+    margin-bottom: 20px;
+}
+
+.add-block input {
+    width: 300px;
+    padding: 5px;
+    border: 1px solid black;
+}
+
+.add-block button {
+    width: 100px;
+    padding: 5px;
+    background-color: blue;
+    color: white;
+    border: 1px solid black;
+}
+
+.counter {
+    background-color: lightgray;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid black;
+}
+
+.counter span {
+    margin-right: 20px;
+}
+
+#todoList {
+    list-style-type: none;
+    padding: 0;
+}
+
+#todoList li {
+    padding: 10px;
+    border: 1px solid black;
+    margin-bottom: 5px;
+    background-color: white;
+}
+
+.task-text {
+    display: inline-block;
+    width: 250px;
+}
+
+.task-done {
+    text-decoration: line-through;
+}
+
+.task-btn {
+    margin-left: 5px;
+    padding: 3px 8px;
+    border: 1px solid black;
+}
+
+.complete-btn {
+    background-color: green;
+    color: white;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+}
